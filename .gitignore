@@ -1,0 +1,8 @@
+# Exclude large original video file
+granite_making.mp4
+
+# Exclude python and system temp files
+*.py
+*.pyc
+.DS_Store
+Thumbs.db
